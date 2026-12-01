@@ -1,0 +1,14 @@
+7 motors 2 servo
+last modified by richardson on 12/1/26
+
+                                                                                      FR/BR/FL/BL
+Motor 1: Drive Motor 1              Hardware Slot: ???      Hardware String: ???        Code reference ID: XXDrive1
+Motor 2: Drive Motor 2              Hardware Slot: ???      Hardware String: ???        Code reference ID: XXDrive2
+Motor 3: Drive Motor 3              Hardware Slot: ???      Hardware String: ???        Code reference ID: XXDrive3
+Motor 4: Drive Motor 1              Hardware Slot: ???      Hardware String: ???        Code reference ID: XXDrive4
+Motor 5: Intake Motor               Hardware Slot: ???      Hardware String: ???        Code reference ID: InScore
+Motor 6: OutTake Motor              Hardware Slot: ???      Hardware String: ???        Code reference ID: OutScore
+Motor 7: Kicker Motor               Hardware Slot: ???      Hardware String: ???        Code reference ID: PassScore
+
+Servo 1: Outtake Deployment Servo   Hardware Slot: ???      Hardware String: ???        Code reference ID: ServoDeploy
+Servo 2: Spindexer Servo            Hardware Slot: ???      Hardware String: ???        Code reference ID: ServoSpin
