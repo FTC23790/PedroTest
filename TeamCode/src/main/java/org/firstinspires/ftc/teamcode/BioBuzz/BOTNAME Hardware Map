@@ -1,0 +1,13 @@
+7 motors 2 servo
+last modified by richardson on 12/1/26
+
+Motor 1: Drive Motor 1    FRMotor   Hardware Slot: CH2      Hardware String: CH2FRDrive        Code Object Name: FRD1
+Motor 2: Drive Motor 2    FLMotor   Hardware Slot: CH0      Hardware String: CH0FLDrive        Code Object Name: FLD2
+Motor 3: Drive Motor 3    BRMotor   Hardware Slot: EH1      Hardware String: EH1BRDrive        Code Object Name: BRD3
+Motor 4: Drive Motor 4    BLMotor   Hardware Slot: EH2      Hardware String: EH2BLDrive        Code Object Name: BlD4
+Motor 5: Intake Motor               Hardware Slot: H      Hardware String: EH0IN             Code Object Name: InScore
+Motor 6: OutTake Motor              Hardware Slot: H      Hardware String: EH1Out            Code Object Name: OutScore
+Motor 7: Kicker Motor               Hardware Slot: H      Hardware String: EH2Kick           Code Object Name: PassScore
+
+Servo 1: Outtake Deployment Servo   Hardware Slot: HS     Hardware String: CHS0Deploy        Code Object Name: ServoDeploy
+Servo 2: Spindexer Servo            Hardware Slot: HS     Hardware String: CHS1Spin          Code Object Name: ServoSpin

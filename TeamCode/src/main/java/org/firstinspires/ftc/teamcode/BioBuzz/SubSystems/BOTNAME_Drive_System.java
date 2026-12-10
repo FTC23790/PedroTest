@@ -30,27 +30,27 @@ public class BOTNAME_Drive_System {
     private double DriveTPS;
 
 
-    Motor_Def FRDrive1 = new Motor_Def();
+    Motor_Def FRD1 = new Motor_Def();
     // FR motor object
-    Motor_Def FLDrive2 = new Motor_Def();
+    Motor_Def FLD2 = new Motor_Def();
     // BR motor object
-    Motor_Def BRDrive3 = new Motor_Def();
+    Motor_Def BRD3 = new Motor_Def();
     // FL motor object
-    Motor_Def BLDrive4 = new Motor_Def();
+    Motor_Def BLD4 = new Motor_Def();
     // FR motor object
     //varible asighment
 
     public void Drive_MotorCal (HardwareMap hardwareMap) {
         //TODO
         // need to check and confirm the motor direction
-        FRDrive1.init(hardwareMap, "CH0FRDrive");
-        FLDrive2.init(hardwareMap, "CH1FLDrive");
-        BRDrive3.init(hardwareMap, "CH2BRDrive");
-        BLDrive4.init(hardwareMap, "CH3BLDrive");
-        //FRDrive1.setDirection(DcMotorSimple.Direction.REVERSE);
-        //FLDrive2.setDirection(DcMotorSimple.Direction.FORWARD);
-        //BRDrive3.setDirection(DcMotorSimple.Direction.FORWARD);
-        //BLDrive4.setDirection(DcMotorSimple.Direction.REVERSE);
+        FRD1.init(hardwareMap, "CH2FRDrive");
+        FLD2.init(hardwareMap, "CH0FLDrive");
+        BRD3.init(hardwareMap, "EH1BRDrive");
+        BLD4.init(hardwareMap, "EH2BLDrive");
+        FRD1.setDirection(DcMotorSimple.Direction.REVERSE);
+        FLD2.setDirection(DcMotorSimple.Direction.FORWARD);
+        BRD3.setDirection(DcMotorSimple.Direction.FORWARD);
+        BLD4.setDirection(DcMotorSimple.Direction.REVERSE);
         //setup block
         DriveTPS = 2787.625;
         // 2,787.625 ticks per second for drive motors 435 RPM
@@ -101,10 +101,10 @@ public class BOTNAME_Drive_System {
         FL = ( (RawFL / MaxRaw) * Power);
         BR = ( (RawBR / MaxRaw) * Power);
         BL = ( (RawBL / MaxRaw) * Power);
-        FRDrive1.setMotorVelocity(FR * DriveTPS);
-        FLDrive2.setMotorVelocity(FL * DriveTPS);
-        BRDrive3.setMotorVelocity(BR * DriveTPS);
-        BLDrive4.setMotorVelocity(BL * DriveTPS);
+        FRD1.setMotorVelocity(FR * DriveTPS);
+        FLD2.setMotorVelocity(FL * DriveTPS);
+        BRD3.setMotorVelocity(BR * DriveTPS);
+        BLD4.setMotorVelocity(BL * DriveTPS);
     }
 
 }
