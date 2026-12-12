@@ -7,22 +7,22 @@ import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import org.firstinspires.ftc.robotcore.external.navigation.AngleUnit;
 import org.firstinspires.ftc.robotcore.external.navigation.DistanceUnit;
 import org.firstinspires.ftc.robotcore.external.navigation.Pose2D;
-import org.firstinspires.ftc.teamcode.BioBuzz.Setup.ImportedStuffs.NO_TOUCH.GoBildaPinpointDriver;
+//import org.firstinspires.ftc.teamcode.BioBuzz.Setup.ImportedStuffs.NO_TOUCH.GoBildaPinpointDriver;
 import org.firstinspires.ftc.teamcode.BioBuzz.SubSystems.BOTNAME_Drive_System;
-//import org.firstinspires.ftc.teamcode.BioBuzz.SubSystems
-//scoring system import
+import org.firstinspires.ftc.teamcode.BioBuzz.SubSystems.BOTNAME_Scoring_System;
 //TODO
 // need to fix all refrences to the Scoring system, currently just commented out
+// and pinpoint
 
 @TeleOp(name = "BOTNAME Main Tele")
 public class BOTNAME_Main_Tele extends OpMode {
-    GoBildaPinpointDriver odo;
+    //GoBildaPinpointDriver odo;
     // makes odo object
     double oldTime = 0;
     // odo bit
     BOTNAME_Drive_System DS = new BOTNAME_Drive_System();
     // drive system object
-    //MK2_Score_System SS = new MK2_Score_System();
+    BOTNAME_Scoring_System SS = new BOTNAME_Scoring_System();
     // score system object
     double LX1;
     double LY1;
@@ -46,28 +46,28 @@ public class BOTNAME_Main_Tele extends OpMode {
     @Override
     public void init() {
         DS.Drive_MotorCal(hardwareMap);
-        //SS.Score_MotorCal(hardwareMap);
+        SS.Score_MotorCal(hardwareMap);
         //Initilise HardwareMap setup
 
         //TODO put in the correct odo pod offsets from the set center point
-        odo = hardwareMap.get(GoBildaPinpointDriver.class, "pinpoint");
-        odo.setOffsets(0, 0 , DistanceUnit.INCH);
-        odo.setEncoderResolution(GoBildaPinpointDriver.GoBildaOdometryPods.goBILDA_4_BAR_POD);
-        odo.setEncoderDirections(GoBildaPinpointDriver.EncoderDirection.FORWARD
-                , GoBildaPinpointDriver.EncoderDirection.FORWARD);
+        //odo = hardwareMap.get(GoBildaPinpointDriver.class, "pinpoint");
+        //odo.setOffsets(0, 0 , DistanceUnit.INCH);
+        //odo.setEncoderResolution(GoBildaPinpointDriver.GoBildaOdometryPods.goBILDA_4_BAR_POD);
+        //odo.setEncoderDirections(GoBildaPinpointDriver.EncoderDirection.FORWARD
+        //        , GoBildaPinpointDriver.EncoderDirection.FORWARD);
         // x dirention then y dierncton
-        odo.resetPosAndIMU();
+        //odo.resetPosAndIMU();
         // odo cal bits
-        odo.setHeading( 0, AngleUnit.DEGREES);
+        //odo.setHeading( 0, AngleUnit.DEGREES);
     }
 
     @Override
     public void loop() {
 
-        Pose2D pos = odo.getPosition();
-        XposCurrent = pos.getY(DistanceUnit.INCH);
-        YposCurrent = pos.getX(DistanceUnit.INCH);
-        RposCurrent = pos.getHeading(AngleUnit.RADIANS);
+        //Pose2D pos = odo.getPosition();
+        //XposCurrent = pos.getY(DistanceUnit.INCH);
+        //YposCurrent = pos.getX(DistanceUnit.INCH);
+        //RposCurrent = pos.getHeading(AngleUnit.RADIANS);
         //feeding the odo positions into code varibles
         // it calls strafe Y and X is frward backard, so calling Y X and X Y
         // to use X as horoziontal strafe and Y forward Backward
@@ -97,7 +97,7 @@ public class BOTNAME_Main_Tele extends OpMode {
         }
         //power matrix
 
-        if (A1 == true) {odo.resetPosAndIMU();}
+        //if (A1 == true) {odo.resetPosAndIMU();}
         //odo yaw reset
 
         if (DD1 == true) {
@@ -114,12 +114,13 @@ public class BOTNAME_Main_Tele extends OpMode {
         DS.Drive_Running();
         // drive system module
 
-        //SS.Scoring_Grabber( DU2 , DD2 , X2 , A2 );
-        //pass forward , pass backward , intake backward , intake forward
+        //TODO Scoring system is off for scrim, need to fix later
+        SS.Scoring_Grabber(A2);
+        //Dropper servo
         //SS.Scoring_Running();
         // score system module
 
-        odo.update();
+        //odo.update();
         // self explaitry
 
         double newTime = getRuntime();

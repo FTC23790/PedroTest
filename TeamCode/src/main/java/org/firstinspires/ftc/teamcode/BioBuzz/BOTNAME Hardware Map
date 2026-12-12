@@ -9,5 +9,5 @@ Motor 5: Intake Motor               Hardware Slot: CH1      Hardware String: CH1
 Motor 6: OutTake Motor              Hardware Slot: EH0      Hardware String: EH0Out            Code Object Name: OutScore
 Motor 7: Kicker Motor               Hardware Slot: ???      Hardware String: EH2Kick           Code Object Name: PassScore
 
-Servo 1: Outtake Deployment Servo   Hardware Slot: HS     Hardware String: CHS0Deploy        Code Object Name: ServoDeploy
+Servo 1: Outtake Deployment Servo   Hardware Slot: EHS0     Hardware String: EHS0Deploy        Code Object Name: ServoDeploy
 Servo 2: Spindexer Servo            Hardware Slot: HS     Hardware String: CHS1Spin          Code Object Name: ServoSpin
