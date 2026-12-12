@@ -8,6 +8,7 @@ import org.firstinspires.ftc.robotcore.external.navigation.AngleUnit;
 import org.firstinspires.ftc.robotcore.external.navigation.DistanceUnit;
 import org.firstinspires.ftc.robotcore.external.navigation.Pose2D;
 //import org.firstinspires.ftc.teamcode.BioBuzz.Setup.ImportedStuffs.NO_TOUCH.GoBildaPinpointDriver;
+import org.firstinspires.ftc.teamcode.BioBuzz.Setup.Motor_Servo_Def.Motor_Def;
 import org.firstinspires.ftc.teamcode.BioBuzz.SubSystems.BOTNAME_Drive_System;
 import org.firstinspires.ftc.teamcode.BioBuzz.SubSystems.BOTNAME_Scoring_System;
 //TODO
@@ -33,6 +34,7 @@ public class BOTNAME_Main_Tele extends OpMode {
     boolean A1;
     boolean A2;
     boolean X2;
+    boolean B2;
     boolean DU2;
     boolean DD2;
     boolean DU1;
@@ -80,6 +82,7 @@ public class BOTNAME_Main_Tele extends OpMode {
         A1 = gamepad1.a;
         A2 = gamepad2.a;
         X2 = gamepad2.x;
+        B2 = gamepad2.b;
         DU2 = gamepad2.dpad_up;
         DD2 = gamepad2.dpad_down;
         DU1 = gamepad1.dpad_up;
@@ -115,9 +118,10 @@ public class BOTNAME_Main_Tele extends OpMode {
         // drive system module
 
         //TODO Scoring system is off for scrim, need to fix later
-        SS.Scoring_Grabber(A2);
+        SS.Scoring_Grabber(X2 , A2, B2);
+        //Dropper/Intake, Spin, Kick
         //Dropper servo
-        //SS.Scoring_Running();
+        SS.Scoring_Running();
         // score system module
 
         //odo.update();
@@ -142,6 +146,8 @@ public class BOTNAME_Main_Tele extends OpMode {
         telemetry.addLine();
         //telemetry.addData("Outake Vel", (SS.OutmotorVel() / SS.OutTPS));
         // outake velocity as a %
+        telemetry.addData("Spin", SS.Spin_telementry());
+        telemetry.addData("Kick", SS.Kick_telementry());
 
     }
 }

@@ -1,12 +1,13 @@
 package org.firstinspires.ftc.teamcode.Decode.Autos;
 
 import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
+import com.qualcomm.robotcore.eventloop.opmode.Disabled;
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 
 import org.firstinspires.ftc.teamcode.Decode.SubSystems.MK2_Drive_System;
 
 
-@Autonomous(name = "Basic Auto")
+@Disabled//(name = "Basic Auto")
 public class MK2_Basic_Auto extends LinearOpMode {
     MK2_Drive_System DS = new MK2_Drive_System();
     @Override

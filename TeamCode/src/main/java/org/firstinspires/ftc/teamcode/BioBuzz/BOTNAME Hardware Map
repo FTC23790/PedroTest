@@ -7,7 +7,7 @@ Motor 3: Drive Motor 3    BRMotor   Hardware Slot: EH1      Hardware String: EH1
 Motor 4: Drive Motor 4    BLMotor   Hardware Slot: EH2      Hardware String: EH2BLDrive        Code Object Name: BlD4
 Motor 5: Intake Motor               Hardware Slot: CH1      Hardware String: CH1IN             Code Object Name: InScore
 Motor 6: OutTake Motor              Hardware Slot: EH0      Hardware String: EH0Out            Code Object Name: OutScore
-Motor 7: Kicker Motor               Hardware Slot: ???      Hardware String: EH2Kick           Code Object Name: PassScore
+Motor 7: Kicker Motor               Hardware Slot: CH3      Hardware String: CH3Kick           Code Object Name: KickScore
 
 Servo 1: Outtake Deployment Servo   Hardware Slot: EHS0     Hardware String: EHS0Deploy        Code Object Name: ServoDeploy
-Servo 2: Spindexer Servo            Hardware Slot: HS     Hardware String: CHS1Spin          Code Object Name: ServoSpin
+Servo 2: Spindexer Servo            Hardware Slot: CHS0     Hardware String: CHS0Spin          Code Object Name: ServoSpin
